@@ -29,15 +29,15 @@ Working in a team to contruct a model of abitoic sulfur cycling on hycean worlds
 
 ## Past Projects, Workshops, and Conferences
 
-#### VLBI Simulations and Imaging Workshop
+#### [VLBI Simulations and Imaging Workshop](https://www.jb.man.ac.uk/VLBISim/Workshop2026/#home)
 
-Attended 3-day VLBI workshop
+Attended 3-day VLBI workshop hosted by Jodrell Bank centre for astrophysics, covering imaging algorithms and synthetic data generation. November 2026.
 
-#### IAA-CSIC Severo Ochoa Advanced School "Where Skies Meet"
+#### [IAA-CSIC Severo Ochoa Advanced School "Where Skies Meet"](https://www.granadacongresos.com/whereskiesmeet)
 
 Attended 1-week interdisciplinary school hosted by the IAA in Granada, covering atmosphere modelling theory and approaches, observations and retreivals, and a practical code workshop, October 2026
 
-#### Icy Moons Summer School
+#### [Icy Moons Summer School](https://icybodies2026.ut.ee/)
 
 Attended 1-week interdisciplinary summer school in Tartu, Estonia, focusing on astrobiology potential of icy moons of the solar system, small bodies, astrochemistry, and stellar system component and formation. As well as lectures, curriculum included observing asteroids and using the data to analyse their trajectories. August 2026
 
