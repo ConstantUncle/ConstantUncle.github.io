@@ -29,9 +29,17 @@ Working in a team to contruct a model of abitoic sulfur cycling on hycean worlds
 
 ## Past Projects, Workshops, and Conferences
 
-#### ESA Academy DYT! 2019 - Team Bubbles
+#### VLBI Simulations and Imaging Workshop
 
-Single-bubble sonoluminescence drop tower experiment, November 2018 - November 2019
+Attended 3-day VLBI workshop
+
+#### IAA-CSIC Severo Ochoa Advanced School "Where Skies Meet"
+
+Attended 1-week interdisciplinary school hosted by the IAA in Granada, covering atmosphere modelling theory and approaches, observations and retreivals, and a practical code workshop, October 2026
+
+#### Icy Moons Summer School
+
+Attended 1-week interdisciplinary summer school in Tartu, Estonia, focusing on astrobiology potential of icy moons of the solar system, small bodies, astrochemistry, and stellar system component and formation. As well as lectures, curriculum included observing asteroids and using the data to analyse their trajectories. August 2026
 
 #### SGAC France Conference 2022 - The Road To NewSpace
 
@@ -44,3 +52,7 @@ Assisted with delivery of 2-day workshop with support of Space NTNU, November 20
 #### ISU MSS21 OMICS Elective
 
 Assisted with delivery of 2-week remote module, April 2021
+
+#### ESA Academy DYT! 2019 - Team Bubbles
+
+Single-bubble sonoluminescence drop tower experiment, November 2018 - November 2019
